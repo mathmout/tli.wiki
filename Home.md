@@ -5,6 +5,9 @@
 
 [Guide pour utiliser git](http://rogerdudler.github.io/git-guide/)
 
+### Config
+
+`git config --global user.name "John Doe"`
 
 ### Créer une working copie. 
 
