@@ -17,7 +17,7 @@ Dans ton répertoire de travail
 
 Dans repertoire tli 
 
-`git pull origin master`
+`git pull`
 
 ### Update 
 
@@ -26,8 +26,6 @@ Dans repertoire tli
 ### Ajouter un fichier 
 
 `git add <filename>`
-
-`git push origin master`
 
 Username : mathmout
 
@@ -40,3 +38,4 @@ Mdp :  tli2016
 ### Faire un commit 
 
 'git commit -m "Commit message" '
+`git push`
