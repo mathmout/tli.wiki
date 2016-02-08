@@ -22,5 +22,8 @@ Ajouter un fichier
 Username : mathmout
 Mdp :  tli2016
 
+Supprimer un fichier 
+`git rm filename`
+
 Faire un commit 
 'git commit -m "Commit message" '
