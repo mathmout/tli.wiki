@@ -17,13 +17,13 @@ Dans ton répertoire de travail
 
 Dans repertoire tli 
 
-`git pull`
+`git pull origin master`
 
 ### Update 
 
 `git pull`
 
-Ajouter un fichier 
+### Ajouter un fichier 
 
 `git add <filename>`
 
