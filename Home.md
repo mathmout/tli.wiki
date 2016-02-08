@@ -6,7 +6,7 @@
 [Guide pour utiliser git](http://rogerdudler.github.io/git-guide/)
 
 
-Créer une working copie. 
+### Créer une working copie. 
 
 Dans ton répertoire de travail
 
@@ -16,8 +16,7 @@ Dans repertoire tli
 
 `git pull`
 
-
-Update 
+### Update 
 
 `git pull`
 
@@ -31,10 +30,10 @@ Username : mathmout
 
 Mdp :  tli2016
 
-Supprimer un fichier 
+### Supprimer un fichier 
 
 `git rm filename`
 
-Faire un commit 
+### Faire un commit 
 
 'git commit -m "Commit message" '
