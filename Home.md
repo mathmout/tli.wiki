@@ -37,5 +37,6 @@ Mdp :  *******
 
 ### Faire un commit 
 
-'git commit -m "Commit message" '
+`git commit -m "Commit message"`
+
 `git push`
